@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Información General</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to bottom right, #4B0082, #C8A2C8, #8B0000);
+      color: white;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      text-align: center;
+      padding: 2rem;
+      background-color: rgba(75, 0, 130, 0.3);
+      box-shadow: 0 0 15px rgba(255, 105, 180, 0.4);
+    }
+
+    header h1 {
+      color: #FFD1DC;
+      text-shadow: 0 0 10px #FF69B4;
+    }
+
+    .section {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      gap: 2rem;
+    }
+
+    .section:nth-child(even) {
+      flex-direction: row-reverse;
+    }
+
+    .text {
+      flex: 1 1 300px;
+      font-size: 1.1rem;
+      line-height: 1.6;
+      background: rgba(255, 255, 255, 0.08);
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(255, 0, 100, 0.3);
+    }
+
+    .text strong {
+      color: #FFD1DC;
+    }
+
+    .imagen-parrafo {
+      flex: 1 1 300px;
+      max-width: 250px;
+      height: auto;
+      border: 2px dashed #DA70D6;
+      border-radius: 8px;
+      object-fit: cover;
+      box-shadow: 0 0 15px rgba(255, 0, 150, 0.3);
+    }
+
+    .navigation-buttons {
+      display: flex;
+      justify-content: space-between;
+      padding: 2rem;
+    }
+
+    .navigation-buttons a {
+      text-decoration: none;
+      padding: 0.8rem 1.5rem;
+      background-color: white;
+      color: #4B0082;
+      border-radius: 8px;
+      font-weight: bold;
+      box-shadow: 0 0 10px rgba(255, 255, 255, 0.4);
+      transition: all 0.3s ease;
+    }
+
+    .navigation-buttons a:hover {
+      background-color: #FF69B4;
+      color: white;
+      box-shadow: 0 0 20px #FF69B4;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background-color: rgba(0, 0, 0, 0.5);
+      font-size: 0.9rem;
+      letter-spacing: 0.5px;
+    }
+
+    @media (max-width: 768px) {
+      .section {
+        flex-direction: column;
+      }
+
+      .navigation-buttons {
+        flex-direction: column;
+        gap: 1rem;
+        align-items: center;
+      }
+
+      .imagen-parrafo {
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+<header style="display: flex; justify-content: flex-start; align-items: center; padding: 10px;">
+  <a href="index.html" style="
+    background-color: purple;
+    color: white;
+    padding: 8px 16px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-family: sans-serif;
+    font-size: 16px;
+  ">
+    Página principal
+  </a>
+</header>
+  <header>
+    <h1>💜 Realidad Virtual y Aumentada 💜</h1>
+    <p>Información general, avances y visión hacia el futuro</p>
+  </header>
+
+  <!-- Información General -->
+  <div class="section">
+    <img src="imagenes/img3.jpg" alt="Experiencia de realidad virtual" class="imagen-parrafo">
+    <div class="text">
+      <strong>INFORMACIÓN GENERAL</strong><br><br>
+      La <strong>Realidad Virtual (VR)</strong> y la <strong>Realidad Aumentada (AR)</strong> son tecnologías que combinan el mundo físico con el digital.  
+      <br><br>
+
+---
+
+💜
+La Realidad Virtual (VR) y la Realidad Aumentada (AR) son tecnologías innovadoras que están cambiando la forma en que interactuamos con el mundo digital.
+Ambas combinan la tecnología, la creatividad y la imaginación para ofrecer experiencias inmersivas que van más allá de lo que los sentidos pueden percibir en la vida real.
+
+La Realidad Virtual sumerge al usuario en un entorno totalmente digital generado por computadora.
+Al utilizar gafas o cascos especiales, las personas pueden explorar mundos tridimensionales, jugar, aprender o incluso simular actividades profesionales, como cirugías o vuelos.
+
+Por otro lado, la Realidad Aumentada no sustituye la realidad, sino que la enriquece, superponiendo información, imágenes o animaciones sobre el entorno físico real.
+Se usa en aplicaciones de celulares, videojuegos, educación y diseño, permitiendo observar objetos digitales en el espacio real.
+
+Estas tecnologías se utilizan actualmente en la educación, para crear clases más interactivas; en la medicina, para entrenar doctores con simulaciones; en la arquitectura, para visualizar edificios antes de construirlos; y en el entretenimiento, con videojuegos inmersivos que hacen sentir al jugador dentro del mundo virtual.
+
+En conjunto, la VR y AR representan un puente entre la imaginación y la realidad, ofreciendo una nueva manera de aprender, crear y conectar con el mundo.
+Su desarrollo sigue creciendo rápidamente, impulsado por los avances en inteligencia artificial, sensores y gráficos 3D, convirtiéndose en pilares fundamentales del futuro digital.  
+     
+	 Ambas tecnologías estimulan los sentidos, permitiendo aprender, crear o explorar desde una nueva perspectiva.
+      <br><br>📌 <strong>Ejemplos cotidianos:</strong><br>
+      - Videojuegos inmersivos como Beat Saber o VRChat.<br>
+      - Aplicaciones educativas que recrean laboratorios o museos.<br>
+      - Mapas interactivos y experiencias 3D en móviles.
+    </div>
+  </div>
+
+  <!-- Avances -->
+  <div class="section">
+    <img src="imagenes/img1.jpg" alt="Avances tecnológicos en VR y AR" class="imagen-parrafo">
+    <div class="text">
+      <strong>AVANCES RECIENTES EN LA REALIDAD VIRTUAL Y AUMENTADA</strong><br><br>
+	  Durante los últimos años, la Realidad Virtual (VR) y la Realidad Aumentada (AR) han experimentado un crecimiento impresionante gracias al desarrollo de nuevas tecnologías y dispositivos más potentes.
+Estos avances han permitido que las experiencias inmersivas sean cada vez más realistas, accesibles y útiles en diferentes ámbitos.
+
+Uno de los mayores progresos ha sido la creación de gafas inteligentes y visores ligeros, que permiten una mejor movilidad y comodidad para los usuarios. Dispositivos como el Meta Quest 3, el Apple Vision Pro o las Microsoft HoloLens ofrecen pantallas de alta resolución y seguimiento preciso de movimientos.
+
+También se ha mejorado la interacción sensorial, incorporando guantes hápticos, sensores corporales y sonido 360°, que logran que las personas sientan, escuchen y se muevan dentro del entorno virtual de manera natural.
+
+En el campo educativo, la VR y AR han abierto puertas a la enseñanza interactiva: los estudiantes pueden realizar experimentos virtuales, viajar por el espacio o recorrer el cuerpo humano sin salir del aula.
+En medicina, los cirujanos practican operaciones con simuladores de realidad virtual, reduciendo riesgos reales.
+
+Otro gran avance es la integración de la inteligencia artificial (IA) con estas tecnologías, lo que permite crear entornos más inteligentes, personalizados y adaptados a las emociones o reacciones del usuario.
+
+Además, las experiencias de Realidad Mixta (MR) —que combinan elementos de la VR y AR— están marcando la nueva era de la innovación.
+Estas experiencias permiten que el usuario interactúe al mismo tiempo con objetos reales y virtuales, logrando una conexión entre ambos mundos.
+
+En resumen, los avances en VR y AR están transformando la forma en que aprendemos, trabajamos, diseñamos y nos entretenemos, abriendo paso a una nueva generación de experiencias digitales más humanas, creativas e inclusivas.
+      Los avances más recientes en estas tecnologías han permitido que sean más accesibles, precisas y realistas.  
+      Gracias a la inteligencia artificial, sensores hápticos y gráficos 3D avanzados, las experiencias son cada vez más naturales e interactivas.
+      <br><br>⚙ <strong>Principales avances:</strong><br>
+      - Gafas más ligeras y cómodas, como Meta Quest 3 y Apple Vision Pro.<br>
+      - Realidad Mixta que combina VR y AR en un solo dispositivo.<br>
+      - Espacios virtuales colaborativos para reuniones y clases.<br>
+      - Hologramas interactivos usados en medicina y arquitectura.<br>
+      - Simuladores que entrenan desde cirujanos hasta pilotos de avión.
+      <br><br>💡 Estos progresos no solo transforman la forma en que jugamos o aprendemos, sino también cómo trabajamos y nos comunicamos.
+    </div>
+  </div>
+
+  <!-- Futuro -->
+  <div class="section">
+    <img src="imagenes/img2.jpg" alt="Futuro de la realidad aumentada" class="imagen-parrafo">
+    <div class="text">
+      <strong>EL FUTURO DE LA REALIDAD VIRTUAL Y AUMENTADA</strong><br><br>
+	  El futuro de la Realidad Virtual (VR) y la Realidad Aumentada (AR) promete transformar por completo la forma en que vivimos, aprendemos y nos comunicamos.
+Estas tecnologías avanzan a un ritmo acelerado y se espera que en los próximos años formen parte esencial de nuestra vida cotidiana, integrándose en la educación, la medicina, el arte, la moda y el entretenimiento.
+
+Uno de los desarrollos más esperados es la expansión del Metaverso, un universo digital donde las personas podrán trabajar, estudiar, comprar o reunirse con amigos en espacios virtuales totalmente personalizados.
+En este entorno, la VR y la AR se unirán para crear experiencias hiperrealistas, donde la frontera entre lo real y lo virtual casi desaparecerá.
+
+También se proyecta el avance de la Realidad Multisensorial, que permitirá sentir texturas, olores y temperaturas dentro de los entornos virtuales. Esto abrirá nuevas posibilidades para la educación práctica, la medicina o el diseño de productos.
+
+La accesibilidad será otra meta importante: se busca que estas tecnologías lleguen a más personas, reduciendo costos y facilitando su uso incluso desde dispositivos móviles o lentes livianos.
+Además, la combinación con la inteligencia artificial hará posible que los entornos virtuales reaccionen a nuestras emociones y necesidades, ofreciendo experiencias únicas y personalizadas.
+
+Por último, el futuro también plantea retos éticos y sociales: será necesario garantizar la seguridad, la privacidad y el bienestar emocional de los usuarios en estos espacios digitales.
+
+En conclusión, la Realidad Virtual y Aumentada no solo representan herramientas tecnológicas, sino también una puerta al futuro de la humanidad.
+Un futuro donde la creatividad, la innovación y la conexión digital se unirán para construir mundos más inclusivos, educativos y emocionantes.
+      El futuro de la VR y AR es prometedor. Se espera que estas tecnologías integren aún más el mundo digital con el físico, dando paso a lo que se conoce como el <strong>Metaverso</strong>, un espacio virtual donde las personas podrán interactuar, estudiar, trabajar y crear sin límites.
+      <br><br>🌈 <strong>Tendencias del futuro:</strong><br>
+      - Expansión del Metaverso en la educación y el arte.<br>
+      - Experiencias multisensoriales con olor, tacto y sonido 360°.<br>
+      - Mayor accesibilidad para todas las edades y sectores.<br>
+      - Uso sostenible de la tecnología para reducir impacto ambiental.<br>
+      - Avances éticos para proteger la privacidad en entornos virtuales.
+      <br><br>✨ En los próximos años, estas herramientas serán tan comunes como los teléfonos inteligentes, cambiando la forma en que percibimos la realidad misma.
+    </div>
+  </div>
+
+  <!-- Navegación -->
+  <div class="navigation-buttons">
+    <a href="index.html">⬅ Atrás</a>
+    <a href="pagina2.html">Siguiente ➡</a>
+  </div>
+
+  <footer>
+      <p>© 2025 Mundo  | Diseñado con 💜 MARICELA ISABEL</p>
+  </footer>
+</body>
+</html>

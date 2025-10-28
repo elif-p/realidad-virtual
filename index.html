@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Realidad Virtual y Aumentada</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #1a001f, #3a0ca3, #b5179e);
+      color: #f3e5f5;
+      text-align: center;
+      overflow-x: hidden;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      padding: 60px 20px 30px;
+      background: rgba(255, 255, 255, 0.05);
+      box-shadow: 0 0 20px rgba(255, 0, 150, 0.3);
+    }
+
+    header h1 {
+      font-size: 2.6em;
+      color: #ffb6c1;
+      text-shadow: 0 0 10px #ff4fa3;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.1em;
+      color: #e0b3ff;
+      margin: 0;
+    }
+
+    .contenedor {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .ilustracion {
+      width: 230px;
+      max-width: 60%;
+      margin: 40px 0;
+      animation: flotar 3s ease-in-out infinite;
+    }
+
+    @keyframes flotar {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+    }
+
+    .botones {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      width: 100%;
+      max-width: 800px;
+    }
+
+    .boton {
+      background: linear-gradient(135deg, #6a0dad, #d63384);
+      color: white;
+      border: none;
+      padding: 16px 30px;
+      border-radius: 50px;
+      font-size: 1.1em;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      text-decoration: none;
+      box-shadow: 0 0 12px rgba(255, 0, 150, 0.4);
+      text-align: center;
+      min-width: 180px;
+    }
+
+    .boton:hover {
+      background: linear-gradient(135deg, #d63384, #6a0dad);
+      transform: scale(1.08);
+      box-shadow: 0 0 25px rgba(255, 105, 180, 0.7);
+    }
+
+    footer {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 15px 10px;
+      color: #f3e5f5;
+      font-size: 0.9em;
+      box-shadow: 0 -2px 10px rgba(255, 0, 150, 0.2);
+    }
+
+    /* 🔹 Diseño responsive */
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2em;
+      }
+
+      header p {
+        font-size: 1em;
+      }
+
+      .boton {
+        font-size: 1em;
+        padding: 14px 24px;
+        min-width: 140px;
+      }
+
+      .ilustracion {
+        width: 180px;
+        margin: 30px 0;
+      }
+    }
+
+    @media (max-width: 480px) {
+      header h1 {
+        font-size: 1.7em;
+      }
+
+      .boton {
+        width: 100%;
+        max-width: 300px;
+      }
+
+      .ilustracion {
+        width: 150px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>✨ Realidad Virtual y Aumentada ✨</h1>
+    <p>Explora mundos digitales, siente la tecnología y vive la innovación.</p>
+  </header>
+
+  <div class="contenedor">
+    <img class="ilustracion" src="https://cdn-icons-png.flaticon.com/512/8101/8101380.png" alt="Gafas VR">
+
+    <div class="botones">
+      <a href="pagina1.html" class="boton">información general</a>
+      <a href="pagina2.html" class="boton">video informativo</a>
+      <a href="pagina3.html" class="boton">tabla de información</a>
+      <a href="formulario.html" class="boton">formulario</a>
+      <a href="pagina5.html" class="boton">informacion del creador</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 Mundo  | Diseñado con 💜 MARICELA ISABEL</p>
+  </footer>
+
+</body>
+</html>
